@@ -1,0 +1,5 @@
+algo,final_avg100
+PPO,276.72
+GAIL,409.6
+BC,384.6
+DAgger,500.0
